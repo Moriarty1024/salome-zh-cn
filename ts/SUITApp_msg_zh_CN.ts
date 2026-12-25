@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TS version="2.1" language="zh_CN"><context><name>@default</name><message><source>APP_OK</source><translation>确定</translation></message><message><source>APP_ERROR</source><translation>错误</translation></message><message><source>APP_UNK_EXCEPTION</source><translation>未知异常</translation></message></context></TS>

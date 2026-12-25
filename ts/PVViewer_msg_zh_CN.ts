@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TS version="2.1" language="zh_CN"><context><name>PVViewer_ViewManager</name><message><source>PARAVIEW_VIEW_TITLE</source><translation>ParaView 场景：%M - 视图：%V</translation></message></context></TS>

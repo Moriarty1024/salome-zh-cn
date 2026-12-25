@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TS version="2.1" language="zh_CN"><context><name>@default</name><message><source>ABOUT_COPYRIGHT</source><translation>版权所有 (C) 2007-2026 CEA、EDF、OPEN CASCADE
+
+版权所有 (C) 2003-2007 OPEN CASCADE、EADS/CCR、LIP6、
+CEA/DEN、CEDRAT、EDF R&amp;D、LEG、PRINCIPIA R&amp;D、BUREAU VERITAS</translation></message><message><source>ABOUT_CAPTION</source><translation>关于 SALOME</translation></message><message><source>APP_NAME</source><translation>SALOME </translation></message><message><source>ABOUT_LICENSE</source><translation>GNU LGPL</translation></message><message><source>ABOUT_TITLE</source><translation>SALOME</translation></message><message><source>APP_VERSION</source><translation>9.16.0</translation></message><message><source>ABOUT_VERSION</source><translation>版本 9.16.0</translation></message></context></TS>

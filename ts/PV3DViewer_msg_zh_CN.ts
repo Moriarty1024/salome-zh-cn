@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TS version="2.1" language="zh_CN"><context><name>SPV3D_ViewManager</name><message><source>PARAVIEW3D_VIEW_TITLE</source><translation>ParaView3D 场景：%M - 视图：%V</translation></message></context></TS>
